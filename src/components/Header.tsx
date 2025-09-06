@@ -10,6 +10,7 @@ import {
 } from "@/components/ui/navigation-menu";
 import { cn } from "@/lib/utils";
 import { ChevronDown, Menu, X } from "lucide-react";
+import logo from "@/assets/Serpaengenharia.png";
 
 const services = [
   { title: "TI & Suporte", href: "/servicos/ti-suporte" },
@@ -28,11 +29,9 @@ export const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <div className="flex items-center">
-            <h1 className="text-2xl font-bold text-primary-foreground">
-              Serpa Engenharia
-            </h1>
-          </div>
+          <a href="/" className="flex items-center">
+            <img src={logo} alt="Serpa Engenharia" className="h-12 w-auto" />
+          </a>
 
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center space-x-8">

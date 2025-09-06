@@ -68,22 +68,17 @@ export const SegmentsSection = () => {
                   {segment.description}
                 </p>
 
-                <div className="flex justify-center">
-                  <ArrowRight 
-                    size={20} 
-                    className="text-accent group-hover:translate-x-1 transition-transform duration-300"
-                  />
-                </div>
+                
               </div>
             </div>
           ))}
         </div>
 
-        <div className="text-center mt-12">
+        {/* <div className="text-center mt-12">
           <Button variant="outline" size="lg">
             Ver todos os casos
           </Button>
-        </div>
+        </div> */}
       </div>
     </section>
   );

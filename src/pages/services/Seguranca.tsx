@@ -12,7 +12,7 @@ export default function Seguranca() {
       
       {/* Hero Section */}
       <section 
-        className="relative pt-20 pb-12 px-4 bg-cover bg-center bg-no-repeat"
+        className="relative pt-32 pb-20 px-4 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${heroImage})` }}
       >
         <div className="absolute inset-0 bg-primary/80"></div>
@@ -106,10 +106,10 @@ export default function Seguranca() {
             Combine segurança física e digital para uma proteção completa do seu negócio.
           </p>
           <div className="flex flex-col md:flex-row gap-4 justify-center">
-            <Button size="lg" variant="secondary">
+            <Button size="lg" variant="outline-white">
               Solicitar Orçamento
             </Button>
-            <Button size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+            <Button size="lg" variant="outline-white">
               Fale Conosco
             </Button>
           </div>

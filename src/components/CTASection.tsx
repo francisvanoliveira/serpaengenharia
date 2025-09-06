@@ -25,9 +25,9 @@ export const CTASection = () => {
             </Button>
             
             <Button 
-              variant="outline" 
+              variant="outline-white" 
               size="lg"
-              className="border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary px-8 py-4 text-lg font-semibold"
+              className="px-8 py-4 text-lg font-semibold"
             >
               <MessageCircle className="mr-2" size={20} />
               WhatsApp
@@ -35,7 +35,7 @@ export const CTASection = () => {
           </div>
 
           <div className="mt-12 text-sm text-primary-foreground/70">
-            <p>Atendimento em todo o Brasil • Suporte 24/7 • Orçamento gratuito</p>
+            <p>Atendimento em toda Manaus • Suporte 24/7 • Orçamento gratuito</p>
           </div>
         </div>
       </div>

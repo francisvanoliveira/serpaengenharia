@@ -7,6 +7,7 @@ import {
   Mail,
   MapPin
 } from "lucide-react";
+import logo from "@/assets/Serpaengenharia.png";
 
 export const Footer = () => {
   return (
@@ -15,10 +16,11 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <h3 className="text-2xl font-bold text-accent-light">Serpa Engenharia</h3>
+            <a href="/" className="flex items-center">
+              <img src={logo} alt="Serpa Engenharia" className="h-15 w-auto" />
+            </a>
             <p className="text-primary-foreground/80 leading-relaxed">
-              Soluções completas em tecnologia e engenharia elétrica industrial. 
-              Excelência técnica e compromisso com a inovação há mais de 25 anos.
+              Soluções completas em tecnologia e engenharia elétrica industrial.
             </p>
           </div>
 
@@ -32,14 +34,11 @@ export const Footer = () => {
               <a href="/sobre" className="block text-primary-foreground/80 hover:text-accent-light transition-colors">
                 Sobre Nós
               </a>
-              <a href="/blog" className="block text-primary-foreground/80 hover:text-accent-light transition-colors">
-                Blog
-              </a>
               <a href="/contato" className="block text-primary-foreground/80 hover:text-accent-light transition-colors">
                 Contato
               </a>
-              <a href="/sustentabilidade" className="block text-primary-foreground/80 hover:text-accent-light transition-colors">
-                Sustentabilidade
+              <a href="/contato" className="block text-primary-foreground/80 hover:text-accent-light transition-colors">
+                Serpa Rastreamento
               </a>
             </nav>
           </div>
@@ -50,17 +49,21 @@ export const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center">
                 <Phone size={16} className="mr-3 text-accent-light" />
-                <span className="text-primary-foreground/80">(11) 99999-9999</span>
+                <span className="text-primary-foreground/80">(92) 99345-0422</span>
+              </div>
+              <div className="flex items-center">
+                <Phone size={16} className="mr-3 text-accent-light" />
+                <span className="text-primary-foreground/80">(92) 99494-8484</span>
               </div>
               <div className="flex items-center">
                 <Mail size={16} className="mr-3 text-accent-light" />
-                <span className="text-primary-foreground/80">contato@serpaengenharia.com</span>
+                <span className="text-primary-foreground/80">serpadean@gmail.com</span>
               </div>
               <div className="flex items-start">
                 <MapPin size={16} className="mr-3 text-accent-light mt-1 flex-shrink-0" />
                 <span className="text-primary-foreground/80">
-                  Rua da Tecnologia, 123<br />
-                  São Paulo - SP, 01234-567
+                  Rua albano melo, 179, Shangrila 3, Parque 10 de Novembro<br/>
+                  Manaus - AM
                 </span>
               </div>
             </div>
@@ -98,7 +101,7 @@ export const Footer = () => {
         <hr className="border-primary-light/30 my-8" />
 
         <div className="text-center text-primary-foreground/60 text-sm">
-          <p>&copy; 2024 Serpa Engenharia. Todos os direitos reservados.</p>
+          <p>&copy; 2025 Serpa Engenharia. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>

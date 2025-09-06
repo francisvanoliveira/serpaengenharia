@@ -106,10 +106,10 @@ export default function TISuporte() {
             Entre em contato conosco e receba um diagnóstico gratuito da sua infraestrutura de TI.
           </p>
           <div className="flex flex-col md:flex-row gap-4 justify-center">
-            <Button size="lg" variant="secondary">
+            <Button size="lg" variant="outline-white">
               Solicitar Orçamento
             </Button>
-            <Button size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+            <Button size="lg" variant="outline-white">
               Fale Conosco
             </Button>
           </div>

@@ -42,9 +42,9 @@ export const HeroSection = () => {
             </Button>
             
             <Button 
-              variant="outline" 
+              variant="outline-white" 
               size="lg"
-              className="border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary px-8 py-4 text-lg font-semibold"
+              className="px-8 py-4 text-lg font-semibold"
             >
               Fale conosco
             </Button>
