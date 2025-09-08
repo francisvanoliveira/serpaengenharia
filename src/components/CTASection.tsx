@@ -28,7 +28,7 @@ export const CTASection = () => {
           </div>
 
           <div className="mt-12 text-sm text-primary-foreground/70">
-            <p>Atendimento em toda Manaus • Suporte 24/7 • Orçamento gratuito</p>
+            <p>Atendimento em toda Manaus • Suporte 24/7 • Faça o seu Orçamento</p>
           </div>
         </div>
       </div>

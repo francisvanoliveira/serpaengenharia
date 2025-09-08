@@ -5,6 +5,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Network, Server, Cable, Router, Database, Globe } from "lucide-react";
 import heroImage from "@/assets/redes-servidores-hero.jpg";
 
+const whatsappUrl = "https://wa.me/5592993450422?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Gostaria%20de%20receber%20informa%C3%A7%C3%B5es%20detalhadas%20e%20um%20or%C3%A7amento%20dos%20servi%C3%A7os%20oferecidos%20pela%20Serpa%20Engenharia.";
+
 export default function RedesServidores() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-background to-secondary/20">
@@ -106,12 +108,11 @@ export default function RedesServidores() {
             Tenha uma rede eficiente e confiável que cresce junto com sua empresa.
           </p>
           <div className="flex flex-col md:flex-row gap-4 justify-center">
-            <Button size="lg" variant="outline-white">
-              Solicitar Orçamento
-            </Button>
-            <Button size="lg" variant="outline-white">
-              Fale Conosco
-            </Button>
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="w-full">
+              <Button size="lg" variant="outline-white">
+                WhatsApp
+              </Button>
+            </a>
           </div>
         </div>
       </section>
