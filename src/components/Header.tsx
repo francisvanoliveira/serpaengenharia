@@ -8,8 +8,7 @@ import {
   NavigationMenuList,
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
-import { cn } from "@/lib/utils";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import logo from "@/assets/Serpaengenharia.png";
 
 const services = [
@@ -24,13 +23,15 @@ const services = [
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
+  const whatsappUrl = "https://wa.me/5592993450422?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Gostaria%20de%20receber%20informa%C3%A7%C3%B5es%20detalhadas%20e%20um%20or%C3%A7amento%20dos%20servi%C3%A7os%20oferecidos%20pela%20Serpa%20Engenharia.";
+
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-primary/95 backdrop-blur-sm border-b border-primary-light">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <a href="/" className="flex items-center">
-            <img src={logo} alt="Serpa Engenharia" className="h-12 w-auto" />
+            <img src={logo} alt="Serpa Engenharia" className="h-10 w-auto" />
           </a>
 
           {/* Desktop Navigation */}
@@ -47,7 +48,7 @@ export const Header = () => {
               <NavigationMenuList>
                 <NavigationMenuItem>
                   <NavigationMenuTrigger className="bg-transparent text-primary-foreground hover:text-accent-light">
-                    Serviços
+                    <a href="/servicos">Serviços</a>
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
                     <div className="grid w-96 gap-3 p-4">
@@ -73,9 +74,11 @@ export const Header = () => {
 
           {/* CTA Button */}
           <div className="hidden lg:block">
-            <Button variant="secondary" className="bg-accent hover:bg-accent-light text-accent-foreground">
-              Solicitar Orçamento
-            </Button>
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+              <Button variant="secondary" className="bg-accent hover:bg-accent-light text-accent-foreground">
+                WhatsApp
+              </Button>
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -98,7 +101,7 @@ export const Header = () => {
                 Sobre
               </a>
               <div className="space-y-2">
-                <span className="text-primary-foreground font-medium">Serviços:</span>
+                <a href="/servicos" className="text-primary-foreground font-medium">Serviços</a>
                 {services.map((service) => (
                   <a
                     key={service.href}
@@ -112,9 +115,11 @@ export const Header = () => {
               <a href="/contato" className="text-primary-foreground hover:text-accent-light transition-colors">
                 Contato
               </a>
-              <Button variant="secondary" className="bg-accent hover:bg-accent-light text-accent-foreground w-full mt-4">
-                Solicitar Orçamento
-              </Button>
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="w-full">
+                <Button variant="secondary" className="bg-accent hover:bg-accent-light text-accent-foreground w-full mt-4">
+                  WhatsApp
+                </Button>
+              </a>
             </nav>
           </div>
         )}

@@ -20,7 +20,7 @@ export const HeroSection = () => {
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-4xl mx-auto text-center text-primary-foreground">
+        <div className="max-w-4xl mx-auto text-center text-primary-foreground pt-20 md:pt-0">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-8 leading-tight">
             Soluções em{" "}
             <span className="text-accent-light">TI, Redes</span>
@@ -34,20 +34,24 @@ export const HeroSection = () => {
           </h2>
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-            <Button 
-              size="lg"
-              className="bg-gradient-cta hover:bg-gradient-cta-hover text-white px-8 py-4 text-lg font-semibold shadow-glow"
-            >
-              Conheça nossos serviços
-            </Button>
+            <a href="/servicos">
+              <Button 
+                size="lg"
+                className="bg-gradient-cta hover:bg-gradient-cta-hover text-white px-8 py-4 text-lg font-semibold shadow-glow"
+              >
+                Conheça nossos serviços
+              </Button>
+            </a>
             
-            <Button 
-              variant="outline-white" 
-              size="lg"
-              className="px-8 py-4 text-lg font-semibold"
-            >
-              Fale conosco
-            </Button>
+            <a href="/contato">
+              <Button 
+                variant="outline-white" 
+                size="lg"
+                className="px-8 py-4 text-lg font-semibold"
+              >
+                Fale conosco
+              </Button>
+            </a>
           </div>
         </div>
       </div>

@@ -43,11 +43,11 @@ export const EngineeringSection = () => {
               </ul>
             </div>
 
-            <div className="mt-8">
+            {/* <div className="mt-8">
               <Button className="bg-gradient-cta hover:bg-gradient-cta-hover text-white" size="lg">
                 Conhecer nossos diferenciais
               </Button>
-            </div>
+            </div> */}
           </div>
 
           <div className="relative">

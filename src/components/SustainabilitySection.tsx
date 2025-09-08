@@ -57,11 +57,11 @@ export const SustainabilitySection = () => {
             ))}
           </div>
 
-          <div className="text-center">
+          {/* <div className="text-center">
             <Button className="bg-accent hover:bg-accent-light text-accent-foreground">
               Saiba mais sobre nossas práticas sustentáveis
             </Button>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

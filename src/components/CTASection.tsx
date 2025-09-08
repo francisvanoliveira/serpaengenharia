@@ -1,7 +1,8 @@
 import { Button } from "@/components/ui/button";
-import { Phone, MessageCircle } from "lucide-react";
 
 export const CTASection = () => {
+  const whatsappUrl = "https://wa.me/5592993450422?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Gostaria%20de%20receber%20informa%C3%A7%C3%B5es%20detalhadas%20e%20um%20or%C3%A7amento%20dos%20servi%C3%A7os%20oferecidos%20pela%20Serpa%20Engenharia.";
+
   return (
     <section className="py-20 bg-gradient-hero">
       <div className="container mx-auto px-4">
@@ -16,22 +17,14 @@ export const CTASection = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-            <Button 
-              size="lg"
-              className="bg-gradient-cta hover:bg-gradient-cta-hover text-white px-8 py-4 text-lg font-semibold shadow-glow"
-            >
-              <Phone className="mr-2" size={20} />
-              Solicitar orçamento
-            </Button>
-            
-            <Button 
-              variant="outline-white" 
-              size="lg"
-              className="px-8 py-4 text-lg font-semibold"
-            >
-              <MessageCircle className="mr-2" size={20} />
-              WhatsApp
-            </Button>
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+              <Button 
+                size="lg"
+                className="bg-gradient-cta hover:bg-gradient-cta-hover text-white px-8 py-4 text-lg font-semibold shadow-glow"
+              >
+                WhatsApp
+              </Button>
+            </a>
           </div>
 
           <div className="mt-12 text-sm text-primary-foreground/70">

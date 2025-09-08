@@ -66,7 +66,7 @@ export const ServicesSection = () => {
             <div 
               key={index}
               className={cn(
-                "group relative bg-card rounded-xl p-8 shadow-card hover:shadow-card-hover",
+                "group relative bg-card rounded-xl p-8 shadow-card hover:shadow-card-hover flex flex-col",
                 "transition-all duration-300 hover:-translate-y-2 border border-border/50"
               )}
             >
@@ -78,16 +78,18 @@ export const ServicesSection = () => {
                 {service.title}
               </h3>
               
-              <p className="text-muted-foreground mb-6 leading-relaxed">
+              <p className="text-muted-foreground mb-6 leading-relaxed flex-grow">
                 {service.description}
               </p>
               
-              <Button 
-                variant="outline" 
-                className="w-full group-hover:bg-accent group-hover:text-accent-foreground transition-colors duration-300"
-              >
-                Saiba mais
-              </Button>
+              <a href={service.href}>
+                <Button 
+                  variant="outline" 
+                  className="w-full group-hover:bg-accent group-hover:text-accent-foreground transition-colors duration-300"
+                >
+                  Saiba mais
+                </Button>
+              </a>
             </div>
           ))}
         </div>
