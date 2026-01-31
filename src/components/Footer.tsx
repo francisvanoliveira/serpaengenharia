@@ -101,7 +101,7 @@ export const Footer = () => {
         <hr className="border-primary-light/30 my-8" />
 
         <div className="text-center text-primary-foreground/60 text-sm">
-          <p>&copy; 2025 Serpa Engenharia. Todos os direitos reservados.</p>
+          <p>&copy; 2026 Serpa Engenharia. Todos os direitos reservados | Desenvolvido por <a href="https://elevatesites.com.br/" target="_blank" rel="noopener noreferrer" className="hover:text-accent-light transition-colors">ElevateSites</a></p>
         </div>
       </div>
     </footer>
